@@ -1,0 +1,8 @@
+{
+  "name": "Remix Carrom Aim Master",
+  "description": "Standalone tournament Carrom board game with real-time laser trajectory prediction, ghost-ball impact guides, auto-aim solver, trick shot challenges, and sandbox mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
